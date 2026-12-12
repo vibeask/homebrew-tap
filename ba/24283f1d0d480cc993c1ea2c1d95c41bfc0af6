@@ -1,0 +1,21 @@
+Formula/vibeask.rb
+  s_1c7e73cec41f45::t_458c364eb0c795 1-39
+README.md
+  s_1c7e73cec41f45::t_b651e773fb968f 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "ba24283f1d0d480cc993c1ea2c1d95c41bfc0af6",
+  "prompts": {},
+  "sessions": {
+    "s_1c7e73cec41f45": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b2cb7828-4ef7-4e10-8a75-48971fa3be8e",
+        "model": "unknown"
+      },
+      "human_author": "yutaro <20573073+yutaro@users.noreply.github.com>"
+    }
+  }
+}
