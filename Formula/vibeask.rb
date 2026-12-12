@@ -4,7 +4,6 @@
 class Vibeask < Formula
   desc "Ask real players about your game's screens from the terminal"
   homepage "https://vibeask.io/docs/cli"
-  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
